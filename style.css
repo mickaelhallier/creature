@@ -13,7 +13,7 @@ html {
 body {
     margin: 0;
     background: #F0C8CA;
-    color: #F5F2E9;
+    color: #161616;
     font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -67,7 +67,7 @@ body {
 
 .why {
     background: #F3EFE5;
-    color: #2D516A;
+    color: #161616;
 
     padding: 100px 8vw;
 }
