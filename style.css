@@ -175,15 +175,21 @@ h2 {
 }
 
 .project-header h3 {
-   font-size: 26px;
-   margin: 0;
-   line-height: 1;
-    }
+    font-size: 28px;
+    margin: 0 0 5px;
+    line-height: 1.1;
+}
+
+.project-header h4 {
+    font-size: 14px;
+    font-weight: normal;
+    margin: 0 0 5px;
+    line-height: 1.2;
+}
 
 .project-header p {
     margin: 0;
-   line-height: 1;
-    
+    line-height: 1.3;
 }
 
 
