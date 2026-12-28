@@ -175,12 +175,10 @@ h2 {
 }
 
 .project-header h3 {
-    margin: 0 0 8px;
+    margin: 0 0 0px;
 
-    font-size: 32px;
-    font-weight: 500;
-    letter-spacing: 0.08em;
-}
+    font-size: 24px;
+    }
 
 .project-header p {
     margin: 0;
